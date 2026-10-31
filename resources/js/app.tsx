@@ -7,10 +7,23 @@ import { resolvePageComponent } from "laravel-vite-plugin/inertia-helpers";
 
 import { Toaster } from "sonner";
 
-const appName = import.meta.env.VITE_APP_NAME || "Laravel";
+const appName =
+    import.meta.env.VITE_APP_NAME && import.meta.env.VITE_APP_NAME !== "Laravel"
+        ? import.meta.env.VITE_APP_NAME
+        : "UPTD Pengelola Parkir Kab. Tasikmalaya";
 
 createInertiaApp({
-    title: (title) => `${title} - ${appName}`,
+    title: (title) => {
+        if (!title) return appName;
+        // Hindari duplikasi jika title halaman sudah menyertakan nama UPTD / Tasikmalaya
+        if (
+            title.toLowerCase().includes("tasikmalaya") ||
+            title.toLowerCase().includes("uptd")
+        ) {
+            return title;
+        }
+        return `${title} - ${appName}`;
+    },
     resolve: (name: string) =>
         resolvePageComponent(
             `./Pages/${name}.tsx`,

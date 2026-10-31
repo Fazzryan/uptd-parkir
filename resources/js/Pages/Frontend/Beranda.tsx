@@ -167,7 +167,7 @@ export default function Beranda({
     return (
         <div className="min-h-screen bg-slate-50 text-slate-800 flex flex-col justify-between selection:bg-blue-100 selection:text-blue-900">
             <SeoHead
-                title="UPTD Pengelola Parkir Kab. Tasikmalaya - Portalan Informasi Resmi"
+                title="UPTD Pengelola Parkir Kab. Tasikmalaya - Portal Informasi Resmi"
                 description="Situs Resmi UPTD Pengelola Parkir Dinas Perhubungan Kabupaten Tasikmalaya. Informasi lengkap tarif parkir resmi, daftar wilayah titik parkir, panduan juru parkir, serta berita terkini."
                 keywords="UPTD Parkir Tasikmalaya, Tarif Parkir Tasikmalaya, Wilayah Parkir Resmi, Juru Parkir Tasikmalaya, Dishub Tasikmalaya"
                 schemaJsonLd={{

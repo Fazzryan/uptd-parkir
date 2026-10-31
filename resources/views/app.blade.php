@@ -6,6 +6,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
     <meta name="robots" content="index, follow" />
     <meta name="description" content="Situs Resmi UPTD Pengelola Parkir Dinas Perhubungan Kabupaten Tasikmalaya - Informasi Tarif Parkir, Wilayah Parkir Resmi, Panduan Juru Parkir, dan Berita Terkini." />
+
+    {{-- Title Tag Utama untuk SEO & Inertia --}}
+    <title inertia>{{ config('app.name') && config('app.name') !== 'Laravel' ? config('app.name') : 'UPTD Pengelola Parkir Dishub Kab. Tasikmalaya' }}</title>
+
+    {{-- Fallback Open Graph / Social Media Preview --}}
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="UPTD Pengelola Parkir Kab. Tasikmalaya" />
+    <meta property="og:title" content="UPTD Pengelola Parkir Kab. Tasikmalaya" />
+    <meta property="og:description" content="Situs Resmi UPTD Pengelola Parkir Dinas Perhubungan Kabupaten Tasikmalaya - Informasi Tarif Parkir, Wilayah Parkir Resmi, Panduan Juru Parkir, dan Berita Terkini." />
+    <meta property="og:image" content="{{ asset('assets/logo/logotasik.png') }}" />
+
     @viteReactRefresh
     @routes
     @vite(['resources/css/app.css', 'resources/js/app.tsx'])
